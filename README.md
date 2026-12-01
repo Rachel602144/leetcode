@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Rachel602144/leetcode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Binary Search
@@ -40,6 +41,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0901-online-stock-span](https://github.com/Rachel602144/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -49,6 +51,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0901-online-stock-span](https://github.com/Rachel602144/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
@@ -82,4 +85,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
 <!---LeetCode Topics End-->
