@@ -42,10 +42,12 @@
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
+| [0155-min-stack](https://github.com/Rachel602144/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0901-online-stock-span](https://github.com/Rachel602144/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/Rachel602144/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0901-online-stock-span](https://github.com/Rachel602144/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
