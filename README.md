@@ -8,6 +8,7 @@
 | [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Rachel602144/leetcode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0739-daily-temperatures](https://github.com/Rachel602144/leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -46,6 +47,7 @@
 | [0155-min-stack](https://github.com/Rachel602144/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0402-remove-k-digits](https://github.com/Rachel602144/leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0739-daily-temperatures](https://github.com/Rachel602144/leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0901-online-stock-span](https://github.com/Rachel602144/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -59,6 +61,7 @@
 | [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
 | [0402-remove-k-digits](https://github.com/Rachel602144/leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0739-daily-temperatures](https://github.com/Rachel602144/leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0901-online-stock-span](https://github.com/Rachel602144/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
@@ -75,6 +78,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
