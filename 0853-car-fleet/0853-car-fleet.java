@@ -18,3 +18,4 @@ class Solution {
         return st.size();
     }
 }
+//a car forms a new fleet only if it cannot catch the fleet ahead before the destination
