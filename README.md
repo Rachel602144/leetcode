@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Rachel602144/leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Rachel602144/leetcode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0739-daily-temperatures](https://github.com/Rachel602144/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
@@ -44,6 +45,7 @@
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rachel602144/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Rachel602144/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Rachel602144/leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Rachel602144/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0402-remove-k-digits](https://github.com/Rachel602144/leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0739-daily-temperatures](https://github.com/Rachel602144/leetcode/tree/main/0739-daily-temperatures/) | Medium |
@@ -70,6 +72,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Rachel602144/leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
