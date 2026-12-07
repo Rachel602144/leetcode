@@ -10,6 +10,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Rachel602144/leetcode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rachel602144/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0739-daily-temperatures](https://github.com/Rachel602144/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -18,6 +19,7 @@
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Rachel602144/leetcode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rachel602144/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +89,7 @@
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rachel602144/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Heap (Priority Queue)
@@ -94,6 +97,7 @@
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Rachel602144/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -125,4 +129,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0402-remove-k-digits](https://github.com/Rachel602144/leetcode/tree/main/0402-remove-k-digits/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 <!---LeetCode Topics End-->
