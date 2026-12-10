@@ -18,6 +18,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/Rachel602144/leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rachel602144/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -173,6 +174,7 @@
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Rachel602144/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rachel602144/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -181,4 +183,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Rachel602144/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
