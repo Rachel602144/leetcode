@@ -17,6 +17,7 @@
 | [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/Rachel602144/leetcode/tree/main/1046-last-stone-weight/) | Easy |
+| [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rachel602144/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Binary Search
@@ -105,6 +106,7 @@
 | [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0853-car-fleet](https://github.com/Rachel602144/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Rachel602144/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rachel602144/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -173,6 +175,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Rachel602144/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rachel602144/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Bucket Sort
@@ -187,4 +190,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Rachel602144/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
 <!---LeetCode Topics End-->
