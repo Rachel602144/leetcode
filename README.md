@@ -154,6 +154,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Rachel602144/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Rachel602144/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/Rachel602144/leetcode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/Rachel602144/leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Rachel602144/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -177,6 +178,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Rachel602144/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Rachel602144/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Rachel602144/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1122-relative-sort-array](https://github.com/Rachel602144/leetcode/tree/main/1122-relative-sort-array/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rachel602144/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
@@ -209,6 +211,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Rachel602144/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Rachel602144/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/Rachel602144/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Rachel602144/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Recursion
@@ -219,4 +222,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Rachel602144/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Rachel602144/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 <!---LeetCode Topics End-->
